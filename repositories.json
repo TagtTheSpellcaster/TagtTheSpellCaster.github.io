@@ -370,24 +370,48 @@
       "url": "https://tagtthespellcaster.github.io/De-Bello-Civili",
       "description": "Un gioco di strategia da tavolo per giocatore singolo vs IA di gioco, ambientato nell'antica Roma. Vinceranno i Cesariani o i Pompeiani?",
       "repository": "https://github.com/TagtTheSpellcaster/De-Bello-Civili",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Giochi da tavolo e di carte",
+      "category_it": "Giochi da tavolo e di carte",
+      "category_en": "Board & Card Games",
+      "tags": [
+        "Strategia",
+        "Tavolo",
+        "IT"
+      ],
+      "tags_it": [
+        "Strategia",
+        "Tavolo",
+        "IT"
+      ],
+      "tags_en": [
+        "Strategy",
+        "Boardgame",
+        "IT"
+      ]
     },
     {
       "name": "Dou-Shou-Qi",
       "url": "https://tagtthespellcaster.github.io/Dou-Shou-Qi",
       "description": "Dou Shou Qi (anche noto come Jungle Chess) è un gioco di strategia cinese, simile a Stratego. Pensato per i bambini, è divertente e veloce anche per gli adulti!",
       "repository": "https://github.com/TagtTheSpellcaster/Dou-Shou-Qi",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Giochi da tavolo e di carte",
+      "category_it": "Giochi da tavolo e di carte",
+      "category_en": "Board & Card Games",
+      "tags": [
+        "Strategia",
+        "Tavolo",
+        "IT"
+      ],
+      "tags_it": [
+        "Strategia",
+        "Tavolo",
+        "IT"
+      ],
+      "tags_en": [
+        "Strategy",
+        "Boardgame",
+        "IT"
+      ]
     },
     {
       "name": "Dust-Racer",
@@ -475,12 +499,27 @@
       "url": "https://tagtthespellcaster.github.io/Formica-Langtoniana",
       "description": "Un'implementazione della Formica di Langton in un mondo toroidale, con libertà di creazione, automi precostruiti, visualizzazione 3D",
       "repository": "https://github.com/TagtTheSpellcaster/Formica-Langtoniana",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Didattica",
+      "category_it": "Didattica",
+      "category_en": "Educational",
+      "tags": [
+        "Simulazione",
+        "Mondo",
+        "3D",
+        "IT"
+      ],
+      "tags_it": [
+        "Simulazione",
+        "Mondo",
+        "3D",
+        "IT"
+      ],
+      "tags_en": [
+        "Simulation",
+        "World",
+        "3D",
+        "IT"
+      ]
     },
     {
       "name": "Fortress-Raid",
@@ -686,12 +725,27 @@
       "url": "https://tagtthespellcaster.github.io/Ludus-Vitae",
       "description": "Un'implementazione del Gioco della Vita di Conway in un mondo toroidale, con libertà di creazione, automi precostruiti, visualizzazione 3D.",
       "repository": "https://github.com/TagtTheSpellcaster/Ludus-Vitae",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Didattica",
+      "category_it": "Didattica",
+      "category_en": "Educational",
+      "tags": [
+        "Simulazione",
+        "Mondo",
+        "3D",
+        "IT"
+      ],
+      "tags_it": [
+        "Simulazione",
+        "Mondo",
+        "3D",
+        "IT"
+      ],
+      "tags_en": [
+        "Simulation",
+        "World",
+        "3D",
+        "IT"
+      ]
     },
     {
       "name": "Machina-Analytica",
@@ -866,12 +920,27 @@
       "url": "https://tagtthespellcaster.github.io/Machina-Turingiana",
       "description": "Un'implementazione interattiva della Macchina di Turing, con tutorial e spiegazioni approfondite, esercizi per imparare e calcolo libero.",
       "repository": "https://github.com/TagtTheSpellcaster/Machina-Turingiana",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Didattica",
+      "category_it": "Didattica",
+      "category_en": "Educational",
+      "tags": [
+        "Informatica",
+        "Calcolo",
+        "Logica",
+        "IT"
+      ],
+      "tags_it": [
+        "Informatica",
+        "Calcolo",
+        "Logica",
+        "IT"
+      ],
+      "tags_en": [
+        "Computer Science",
+        "Computation",
+        "Logic",
+        "IT"
+      ]
     },
     {
       "name": "Machinamentum-Anisocyclicum",
@@ -1111,12 +1180,27 @@
       "url": "https://tagtthespellcaster.github.io/Scriptorium-Arcanum",
       "description": "Cinque sistemi crittografici a confronto, con una brevissima storia introduttiva, tutorial, qualche esercizio e tanta pratica divertente!",
       "repository": "https://github.com/TagtTheSpellcaster/Scriptorium-Arcanum",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Didattica",
+      "category_it": "Didattica",
+      "category_en": "Educational",
+      "tags": [
+        "Crittografia",
+        "Logica",
+        "Storia",
+        "IT"
+      ],
+      "tags_it": [
+        "Crittografia",
+        "Logica",
+        "Storia",
+        "IT"
+      ],
+      "tags_en": [
+        "Cryptography",
+        "Logic",
+        "History",
+        "IT"
+      ]
     },
     {
       "name": "Senet",
