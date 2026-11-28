@@ -1110,5 +1110,121 @@
         "IT"
       ]
     }
+  },
+  "De-Bello-Civili": {
+    "category": {
+      "it": "Giochi da tavolo e di carte",
+      "en": "Board & Card Games"
+    },
+    "tags": {
+      "it": [
+        "Strategia",
+        "Tavolo",
+        "IT"
+      ],
+      "en": [
+        "Strategy",
+        "Boardgame",
+        "IT"
+      ]
+    }
+  },
+  "Dou-Shou-Qi": {
+    "category": {
+      "it": "Giochi da tavolo e di carte",
+      "en": "Board & Card Games"
+    },
+    "tags": {
+      "it": [
+        "Strategia",
+        "Tavolo",
+        "IT"
+      ],
+      "en": [
+        "Strategy",
+        "Boardgame",
+        "IT"
+      ]
+    }
+  },
+  "Formica-Langtoniana": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Simulazione",
+        "Mondo",
+        "3D",
+        "IT"
+      ],
+      "en": [
+        "Simulation",
+        "World",
+        "3D",
+        "IT"
+      ]
+    }
+  },
+  "Ludus-Vitae": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Simulazione",
+        "Mondo",
+        "3D",
+        "IT"
+      ],
+      "en": [
+        "Simulation",
+        "World",
+        "3D",
+        "IT"
+      ]
+    }
+  },
+  "Machina-Turingiana": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Informatica",
+        "Calcolo",
+        "Logica",
+        "IT"
+      ],
+      "en": [
+        "Computer Science",
+        "Computation",
+        "Logic",
+        "IT"
+      ]
+    }
+  },
+  "Scriptorium-Arcanum": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Crittografia",
+        "Logica",
+        "Storia",
+        "IT"
+      ],
+      "en": [
+        "Cryptography",
+        "Logic",
+        "History",
+        "IT"
+      ]
+    }
   }
 }

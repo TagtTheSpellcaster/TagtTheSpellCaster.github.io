@@ -131,5 +131,35 @@
     "en": {
       "description": "An emulator of Charles Babbage's Differential Engine. Includes tutorials, a presentation, exercises, and free computation."
     }
+  },
+  "De-Bello-Civili": {
+    "en": {
+      "description": "A single-player strategy board game pitting a human player against the game's AI, set in ancient Rome. Will the Caesarians or the Pompeians prevail?"
+    }
+  },
+  "Dou-Shou-Qi": {
+    "en": {
+      "description": "Dou Shou Qi (also known as Jungle Chess) is a Chinese strategy game similar to Stratego. Designed for children, it's fun and fast-paced even for adults!"
+    }
+  },
+  "Formica-Langtoniana": {
+    "en": {
+      "description": "An implementation of Langton's Ant in a toroidal world, featuring creative freedom, pre-built automata, and 3D visualization"
+    }
+  },
+  "Ludus-Vitae": {
+    "en": {
+      "description": "An implementation of Conway's Game of Life in a toroidal world, featuring creative freedom, pre-built automata, and 3D visualization."
+    }
+  },
+  "Machina-Turingiana": {
+    "en": {
+      "description": "An interactive implementation of the Turing machine, featuring tutorials and in-depth explanations, exercises to help you learn, and a free-form calculator."
+    }
+  },
+  "Scriptorium-Arcanum": {
+    "en": {
+      "description": "A comparison of five cryptographic systems, featuring a very brief introductory history, a tutorial, a few exercises, and lots of fun hands-on practice!"
+    }
   }
 }
