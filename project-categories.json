@@ -1056,13 +1056,13 @@
       "it": [
         "Logica",
         "Crittografia",
-        "Didattica",
+        "Informatica",
         "IT"
       ],
       "en": [
         "Logic",
         "Cryptography",
-        "Education",
+        "Computer science",
         "IT"
       ]
     }
@@ -1297,8 +1297,8 @@
   },
   "Machinatio-Antikytherensis": {
     "category": {
-      "it": "Altri progetti",
-      "en": "Other Projects"
+      "it": "Didattica",
+      "en": "Educational"
     },
     "tags": {
       "it": [
