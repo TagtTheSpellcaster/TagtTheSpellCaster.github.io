@@ -347,6 +347,36 @@
       ]
     },
     {
+      "name": "Computatorium-Homunculi",
+      "url": "https://tagtthespellcaster.github.io/Computatorium-Homunculi",
+      "description": "Una macchina didattica basata sull'architettura di Von Neumann, con storia, spiegazioni animate, esercizi per capire meglio e il mitico omino che si muove per svolgere le operazioni.",
+      "repository": "https://github.com/TagtTheSpellcaster/Computatorium-Homunculi",
+      "category": "Didattica",
+      "category_it": "Didattica",
+      "category_en": "Educational",
+      "tags": [
+        "Emulatore",
+        "Informatica",
+        "Storia",
+        "Calcolo",
+        "IT"
+      ],
+      "tags_it": [
+        "Emulatore",
+        "Informatica",
+        "Storia",
+        "Calcolo",
+        "IT"
+      ],
+      "tags_en": [
+        "Emulator",
+        "Computer Science",
+        "History",
+        "Computing",
+        "IT"
+      ]
+    },
+    {
       "name": "convertitore-cartelle",
       "url": "https://tagtthespellcaster.github.io/convertitore-cartelle",
       "description": "Convertitore cartelle->parole e parole->cartelle",
