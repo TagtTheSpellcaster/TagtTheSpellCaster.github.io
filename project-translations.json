@@ -181,5 +181,13 @@
     "en": {
       "description": "An educational simulator of an 8-bit computer, featuring an interactive learning path, progressive exercises, and unrestricted use of the machine."
     }
+  },
+  "Computatorium-Homunculi": {
+    "it": {
+      "description": "Una macchina didattica basata sull'architettura di Von Neumann, con storia, spiegazioni animate, esercizi per capire meglio e il mitico omino che si muove per svolgere le operazioni."
+    },
+    "en": {
+      "description": "An educational program based on the von Neumann architecture, featuring a history overview, animated explanations, exercises to help you understand better, and the iconic little figure that moves around to perform the operations."
+    }
   }
 }

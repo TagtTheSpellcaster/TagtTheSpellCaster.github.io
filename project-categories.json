@@ -1316,5 +1316,27 @@
         "IT"
       ]
     }
+  },
+  "Computatorium-Homunculi": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Emulatore",
+        "Informatica",
+        "Storia",
+        "Calcolo",
+        "IT"
+      ],
+      "en": [
+        "Emulator",
+        "Computer Science",
+        "History",
+        "Computing",
+        "IT"
+      ]
+    }
   }
 }
