@@ -266,6 +266,18 @@
       ]
     },
     {
+      "name": "Calcolatorium",
+      "url": "https://tagtthespellcaster.github.io/Calcolatorium",
+      "description": "Museo interattivo del calcolo",
+      "repository": "https://github.com/TagtTheSpellcaster/Calcolatorium",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Calcs-Conversions",
       "url": "https://tagtthespellcaster.github.io/Calcs-Conversions",
       "description": "Convertitore online di misure per Dungeons & Dragons",
