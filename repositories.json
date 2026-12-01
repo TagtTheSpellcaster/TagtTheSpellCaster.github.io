@@ -1006,6 +1006,18 @@
       ]
     },
     {
+      "name": "Machinatio-Antikytherensis",
+      "url": "https://tagtthespellcaster.github.io/Machinatio-Antikytherensis",
+      "description": "Un emulatore del meccanismo di Antikythera. Con presentazione storica, spiegazioni animate, utilizzo libero.",
+      "repository": "https://github.com/TagtTheSpellcaster/Machinatio-Antikytherensis",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Meditation-Timer",
       "url": "https://tagtthespellcaster.github.io/Meditation-Timer",
       "description": "A simple, Open Source meditation timer.",
