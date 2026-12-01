@@ -161,5 +161,25 @@
     "en": {
       "description": "A comparison of five cryptographic systems, featuring a very brief introductory history, a tutorial, a few exercises, and lots of fun hands-on practice!"
     }
+  },
+  "Machina-Arithmetica": {
+    "en": {
+      "description": "A Pascalina emulator, featuring a historical introduction, an explanation of how it works, exercises arranged in order of increasing difficulty, and unrestricted use of the calculator."
+    }
+  },
+  "Machina-Leibniziana": {
+    "en": {
+      "description": "An emulator of Leibniz's calculator (Stepped Reckoner), featuring a historical introduction, an explanation of its mechanism, exercises arranged in order of increasing difficulty, and unrestricted use of the calculator."
+    }
+  },
+  "Machinatio-Antikytherensis": {
+    "en": {
+      "description": "An emulator of the Antikythera mechanism. Includes a historical overview, animated explanations, and is free to use."
+    }
+  },
+  "Byte8": {
+    "en": {
+      "description": "An educational simulator of an 8-bit computer, featuring an interactive learning path, progressive exercises, and unrestricted use of the machine."
+    }
   }
 }

@@ -1226,5 +1226,95 @@
         "IT"
       ]
     }
+  },
+  "Byte8": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Emulatore",
+        "8 bit",
+        "Informatica",
+        "Storia",
+        "Programmazione",
+        "IT"
+      ],
+      "en": [
+        "Emulator",
+        "8-bit",
+        "Computer science",
+        "History",
+        "Programming",
+        "IT"
+      ]
+    }
+  },
+  "Machina-Arithmetica": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Emulatore",
+        "Informatica",
+        "Calcolatrice",
+        "Storia",
+        "IT"
+      ],
+      "en": [
+        "Emulator",
+        "Computer Science",
+        "Calculator",
+        "History",
+        "IT"
+      ]
+    }
+  },
+  "Machina-Leibniziana": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Emulatore",
+        "Informatica",
+        "Calcolatrice",
+        "Storia",
+        "IT"
+      ],
+      "en": [
+        "Emulator",
+        "Computer Science",
+        "Calculator",
+        "History",
+        "IT"
+      ]
+    }
+  },
+  "Machinatio-Antikytherensis": {
+    "category": {
+      "it": "Altri progetti",
+      "en": "Other Projects"
+    },
+    "tags": {
+      "it": [
+        "Astronomia",
+        "Grecia antica",
+        "Emulatore",
+        "Storia",
+        "IT"
+      ],
+      "en": [
+        "Astronomy",
+        "Ancient Greece",
+        "Emulator",
+        "History",
+        "IT"
+      ]
+    }
   }
 }
