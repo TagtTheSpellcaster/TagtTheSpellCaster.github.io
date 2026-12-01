@@ -206,6 +206,18 @@
       ]
     },
     {
+      "name": "Byte8",
+      "url": "https://tagtthespellcaster.github.io/Byte8",
+      "description": "Simulatore didattico di un computer a 8 bit, con percorso didattico interattivo, esercizi progressivi e utilizzo libero della macchina.",
+      "repository": "https://github.com/TagtTheSpellcaster/Byte8",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Calamus-Automaticus",
       "url": "https://tagtthespellcaster.github.io/Calamus-Automaticus",
       "description": "Interprete Logo in un unico file HTML, con grafica a tartaruga in versione steampunk: un automa-pantografo traccia su un foglio le figure descritte da un programma.",
@@ -778,6 +790,18 @@
       ]
     },
     {
+      "name": "Machina-Arithmetica",
+      "url": "https://tagtthespellcaster.github.io/Machina-Arithmetica",
+      "description": "Un emulatore di pascalina, con introduzione storica, spiegazione del meccanismo, esercizi in ordine di difficoltà crescente e utilizzo libero della calcolatrice.",
+      "repository": "https://github.com/TagtTheSpellcaster/Machina-Arithmetica",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Machina-Ballistica",
       "url": "https://tagtthespellcaster.github.io/Machina-Ballistica",
       "description": "A vintage steampunk pinball game",
@@ -887,6 +911,18 @@
         "Platform",
         "IT"
       ]
+    },
+    {
+      "name": "Machina-Leibniziana",
+      "url": "https://tagtthespellcaster.github.io/Machina-Leibniziana",
+      "description": "Un emulatore della calcolatrice di Leibniz (Stepped Reckoner), con introduzione storica, spiegazione del meccanismo, esercizi in ordine di difficoltà crescente e utilizzo libero della calcolatrice.",
+      "repository": "https://github.com/TagtTheSpellcaster/Machina-Leibniziana",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
     },
     {
       "name": "Machina-Stochastica",
