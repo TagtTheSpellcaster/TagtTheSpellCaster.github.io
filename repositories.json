@@ -210,12 +210,33 @@
       "url": "https://tagtthespellcaster.github.io/Byte8",
       "description": "Simulatore didattico di un computer a 8 bit, con percorso didattico interattivo, esercizi progressivi e utilizzo libero della macchina.",
       "repository": "https://github.com/TagtTheSpellcaster/Byte8",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Didattica",
+      "category_it": "Didattica",
+      "category_en": "Educational",
+      "tags": [
+        "Emulatore",
+        "8 bit",
+        "Informatica",
+        "Storia",
+        "Programmazione",
+        "IT"
+      ],
+      "tags_it": [
+        "Emulatore",
+        "8 bit",
+        "Informatica",
+        "Storia",
+        "Programmazione",
+        "IT"
+      ],
+      "tags_en": [
+        "Emulator",
+        "8-bit",
+        "Computer science",
+        "History",
+        "Programming",
+        "IT"
+      ]
     },
     {
       "name": "Calamus-Automaticus",
@@ -794,12 +815,30 @@
       "url": "https://tagtthespellcaster.github.io/Machina-Arithmetica",
       "description": "Un emulatore di pascalina, con introduzione storica, spiegazione del meccanismo, esercizi in ordine di difficoltà crescente e utilizzo libero della calcolatrice.",
       "repository": "https://github.com/TagtTheSpellcaster/Machina-Arithmetica",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Didattica",
+      "category_it": "Didattica",
+      "category_en": "Educational",
+      "tags": [
+        "Emulatore",
+        "Informatica",
+        "Calcolatrice",
+        "Storia",
+        "IT"
+      ],
+      "tags_it": [
+        "Emulatore",
+        "Informatica",
+        "Calcolatrice",
+        "Storia",
+        "IT"
+      ],
+      "tags_en": [
+        "Emulator",
+        "Computer Science",
+        "Calculator",
+        "History",
+        "IT"
+      ]
     },
     {
       "name": "Machina-Ballistica",
@@ -917,12 +956,30 @@
       "url": "https://tagtthespellcaster.github.io/Machina-Leibniziana",
       "description": "Un emulatore della calcolatrice di Leibniz (Stepped Reckoner), con introduzione storica, spiegazione del meccanismo, esercizi in ordine di difficoltà crescente e utilizzo libero della calcolatrice.",
       "repository": "https://github.com/TagtTheSpellcaster/Machina-Leibniziana",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Didattica",
+      "category_it": "Didattica",
+      "category_en": "Educational",
+      "tags": [
+        "Emulatore",
+        "Informatica",
+        "Calcolatrice",
+        "Storia",
+        "IT"
+      ],
+      "tags_it": [
+        "Emulatore",
+        "Informatica",
+        "Calcolatrice",
+        "Storia",
+        "IT"
+      ],
+      "tags_en": [
+        "Emulator",
+        "Computer Science",
+        "Calculator",
+        "History",
+        "IT"
+      ]
     },
     {
       "name": "Machina-Stochastica",
@@ -1013,9 +1070,27 @@
       "category": "Altri progetti",
       "category_it": "Altri progetti",
       "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "tags": [
+        "Astronomia",
+        "Grecia antica",
+        "Emulatore",
+        "Storia",
+        "IT"
+      ],
+      "tags_it": [
+        "Astronomia",
+        "Grecia antica",
+        "Emulatore",
+        "Storia",
+        "IT"
+      ],
+      "tags_en": [
+        "Astronomy",
+        "Ancient Greece",
+        "Emulator",
+        "History",
+        "IT"
+      ]
     },
     {
       "name": "Meditation-Timer",
