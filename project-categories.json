@@ -1338,5 +1338,29 @@
         "IT"
       ]
     }
+  },
+  "Calcolatorium": {
+    "category": {
+      "it": "Siti & Web",
+      "en": "Websites & Web"
+    },
+    "tags": {
+      "it": [
+        "Calcolo",
+        "Didattica",
+        "Informatica",
+        "Storia",
+        "Scuola",
+        "IT"
+      ],
+      "en": [
+        "Mathematics",
+        "Teaching",
+        "Computer Science",
+        "History",
+        "School",
+        "IT"
+      ]
+    }
   }
 }

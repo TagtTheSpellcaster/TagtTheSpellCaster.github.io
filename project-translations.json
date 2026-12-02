@@ -189,5 +189,10 @@
     "en": {
       "description": "An educational program based on the von Neumann architecture, featuring a history overview, animated explanations, exercises to help you understand better, and the iconic little figure that moves around to perform the operations."
     }
+  },
+  "Calcolatorium": {
+    "en": {
+      "description": "Interactive Museum of Computing"
+    }
   }
 }
