@@ -270,12 +270,33 @@
       "url": "https://tagtthespellcaster.github.io/Calcolatorium",
       "description": "Museo interattivo del calcolo",
       "repository": "https://github.com/TagtTheSpellcaster/Calcolatorium",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Siti & Web",
+      "category_it": "Siti & Web",
+      "category_en": "Websites & Web",
+      "tags": [
+        "Calcolo",
+        "Didattica",
+        "Informatica",
+        "Storia",
+        "Scuola",
+        "IT"
+      ],
+      "tags_it": [
+        "Calcolo",
+        "Didattica",
+        "Informatica",
+        "Storia",
+        "Scuola",
+        "IT"
+      ],
+      "tags_en": [
+        "Mathematics",
+        "Teaching",
+        "Computer Science",
+        "History",
+        "School",
+        "IT"
+      ]
     },
     {
       "name": "Calcs-Conversions",
