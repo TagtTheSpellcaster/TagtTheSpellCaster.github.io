@@ -1362,5 +1362,67 @@
         "IT"
       ]
     }
+  },
+  "Machina-Albertiana": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Storia",
+        "Crittografia",
+        "IT"
+      ],
+      "en": [
+        "History",
+        "Cryptography",
+        "IT"
+      ]
+    }
+  },
+  "Officina-Logica": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Informatica",
+        "Logica",
+        "Digitale",
+        "IT"
+      ],
+      "en": [
+        "Computer Science",
+        "Logic",
+        "Digital Technology",
+        "IT"
+      ]
+    }
+  },
+  "Telarium-Jacquardianum": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Programmazione",
+        "Schede perforate",
+        "Tecnologia",
+        "Rivoluzione industriale",
+        "Tessitura",
+        "IT"
+      ],
+      "en": [
+        "Programming",
+        "Punch Cards",
+        "Technology",
+        "Industrial Revolution",
+        "Weaving",
+        "IT"
+      ]
+    }
   }
 }

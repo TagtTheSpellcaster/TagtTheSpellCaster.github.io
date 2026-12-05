@@ -194,5 +194,20 @@
     "en": {
       "description": "Interactive Museum of Computing"
     }
+  },
+  "Machina-Albertiana": {
+    "en": {
+      "description": "An emulator of Alberti's Disk for cryptography. Includes an introduction, history, exercises, and is free to use."
+    }
+  },
+  "Officina-Logica": {
+    "en": {
+      "description": "A comprehensive digital logic lab. History, tutorials, exercises, and a lab where you can conduct your own experiments."
+    }
+  },
+  "Telarium-Jacquardianum": {
+    "en": {
+      "description": "A simulator of the first punch cards, which were used to program Jacquard loom patterns. Includes historical background, tutorials, exercises, and free access."
+    }
   }
 }
