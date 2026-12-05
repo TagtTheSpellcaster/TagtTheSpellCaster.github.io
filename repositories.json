@@ -844,6 +844,18 @@
       ]
     },
     {
+      "name": "Machina-Albertiana",
+      "url": "https://tagtthespellcaster.github.io/Machina-Albertiana",
+      "description": "Un emulatore del Disco di Alberti per la crittografia. Con presentazione, storia, esercizi e uso libero.",
+      "repository": "https://github.com/TagtTheSpellcaster/Machina-Albertiana",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Machina-Analytica",
       "url": "https://tagtthespellcaster.github.io/Machina-Analytica",
       "description": "Un emulatore della macchina analitica di Charles Babbage. Con tutorial, presentazione, esercizi e calcolo libero.",
@@ -1237,6 +1249,18 @@
       ]
     },
     {
+      "name": "Officina-Logica",
+      "url": "https://tagtthespellcaster.github.io/Officina-Logica",
+      "description": "Un completo laboratorio di logica digitale. Storia, tutorial, esercizi e laboratorio per fare i propri esperimenti.",
+      "repository": "https://github.com/TagtTheSpellcaster/Officina-Logica",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Organum-Vaporarium",
       "url": "https://tagtthespellcaster.github.io/Organum-Vaporarium",
       "description": "Riuscirai a ricordare la sequenza di suoni, colori e lunghezza delle canne? Quanto sarà lunga la sequenza che ricordi?",
@@ -1555,6 +1579,18 @@
         "PWA",
         "EN"
       ]
+    },
+    {
+      "name": "Telarium-Jacquardianum",
+      "url": "https://tagtthespellcaster.github.io/Telarium-Jacquardianum",
+      "description": "Un simulatore delle prime schede perforate, utilizzate per programmare i disegni dei telai Jacquard. Con cenni storici, tutorial, esercizi e uso libero.",
+      "repository": "https://github.com/TagtTheSpellcaster/Telarium-Jacquardianum",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
     },
     {
       "name": "Tutlayin",
