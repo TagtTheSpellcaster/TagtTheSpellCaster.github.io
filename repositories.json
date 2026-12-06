@@ -1,6 +1,18 @@
 {
   "projects": [
     {
+      "name": "Abacus",
+      "url": "https://tagtthespellcaster.github.io/Abacus",
+      "description": "Che cos'è e come funziona un abaco, la prima macchina da calcolo della storia. Storia, tutorial, spiegazioni, esercizi e utilizzo libero.",
+      "repository": "https://github.com/TagtTheSpellcaster/Abacus",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Accordatore-Vocale-Accessibile",
       "url": "https://tagtthespellcaster.github.io/Accordatore-Vocale-Accessibile",
       "description": "Un accordatore vocale accessibile per non vedenti e ipovedenti. Con indicatore di gauge e di note grande e contrastato e motore vocale che legge le note, indicando se sono basse o alte, utile per i non vedenti.",
