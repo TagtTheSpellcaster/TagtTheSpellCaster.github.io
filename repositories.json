@@ -1273,6 +1273,18 @@
       ]
     },
     {
+      "name": "Officina-della-Fisica",
+      "url": "https://tagtthespellcaster.github.io/Officina-della-Fisica",
+      "description": "Un museo interattivo della fisica, dalla fisica classica alle scienze di frontiera.",
+      "repository": "https://github.com/TagtTheSpellcaster/Officina-della-Fisica",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Officina-Logica",
       "url": "https://tagtthespellcaster.github.io/Officina-Logica",
       "description": "Un completo laboratorio di logica digitale. Storia, tutorial, esercizi e laboratorio per fare i propri esperimenti.",
@@ -1480,6 +1492,18 @@
         "EN",
         "IT"
       ]
+    },
+    {
+      "name": "Solarium",
+      "url": "https://tagtthespellcaster.github.io/Solarium",
+      "description": "Come si misura il tempo: la meridiana. Introduzione storica, spiegazione del funzionamento, eserciziario e una sotto-app per progettare la tua personale meridiana.",
+      "repository": "https://github.com/TagtTheSpellcaster/Solarium",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
     },
     {
       "name": "Street-Crosser",
