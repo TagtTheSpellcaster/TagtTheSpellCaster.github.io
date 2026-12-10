@@ -37,6 +37,18 @@
       ]
     },
     {
+      "name": "Aether-Poly",
+      "url": "https://tagtthespellcaster.github.io/Aether-Poly",
+      "description": "Conquista l'Impero del Vapore con questo gioco da tavolo ispirato a Monopoly... in salsa steampunk!",
+      "repository": "https://github.com/TagtTheSpellcaster/Aether-Poly",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Apparatus-Tricolumnis",
       "url": "https://tagtthespellcaster.github.io/Apparatus-Tricolumnis",
       "description": "La classica Torre di Hanoi, in salsa steampunk",
@@ -189,6 +201,18 @@
         "Programming",
         "IT"
       ]
+    },
+    {
+      "name": "Biliardo-all-italiana",
+      "url": "https://tagtthespellcaster.github.io/Biliardo-all-italiana",
+      "description": "Un emulatore di biliardo all'italiana con emulazione fisica avanzata e realistica.",
+      "repository": "https://github.com/TagtTheSpellcaster/Biliardo-all-italiana",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
     },
     {
       "name": "BioMetaCalc",
@@ -522,6 +546,18 @@
       ]
     },
     {
+      "name": "DuneMap",
+      "url": "https://tagtthespellcaster.github.io/DuneMap",
+      "description": "Una mappa stellare interattiva dell'Impero di Dune. Contiene oltre 135 sistemi dello Yale Bright Star Catalog (anch'essi raggiungibili).",
+      "repository": "https://github.com/TagtTheSpellcaster/DuneMap",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Dust-Racer",
       "url": "https://tagtthespellcaster.github.io/Dust-Racer",
       "description": "An offroad car racer, inspired by 1982 Pole Position",
@@ -682,6 +718,18 @@
         "1971",
         "EN"
       ]
+    },
+    {
+      "name": "Gear-Empire",
+      "url": "https://tagtthespellcaster.github.io/Gear-Empire",
+      "description": "Un gioco strategico su una plancia mondiale, ispirato al celeberrimo Risiko, in salsa steampunk.",
+      "repository": "https://github.com/TagtTheSpellcaster/Gear-Empire",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
     },
     {
       "name": "Giallo-alla-Tenuta",
