@@ -1806,6 +1806,18 @@
       ]
     },
     {
+      "name": "Visualizzatore-sferico-equirettangolare",
+      "url": "https://tagtthespellcaster.github.io/Visualizzatore-sferico-equirettangolare",
+      "description": "Un visualizzatore sferico equirettangolare. Zoom, pan, pan automatico, verifica 2:1, possibilità di padding se l'immagine non è 2.1.",
+      "repository": "https://github.com/TagtTheSpellcaster/Visualizzatore-sferico-equirettangolare",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Wari",
       "url": "https://tagtthespellcaster.github.io/Wari",
       "description": "Una versione elettronica online del Wari, il più diffuso dei mancala, con due set di regole (Abapa e Caraibi), tre livelli di gioco e strategia avanzata",
