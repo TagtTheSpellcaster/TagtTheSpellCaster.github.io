@@ -249,5 +249,10 @@
     "en": {
       "description": "An equirectangular spherical viewer. Zoom, pan, auto-pan, 2:1 verification, and the option to pad the image if it is not in the 2:1 aspect ratio."
     }
+  },
+  "Hnefatafl": {
+    "en": {
+      "description": "The ancient game of “Viking Chess.” History, illustrated rules, strategy, three sets of implemented rules, and gameplay for two players or a single player against the computer."
+    }
   }
 }

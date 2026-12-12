@@ -1588,5 +1588,29 @@
         "IT"
       ]
     }
+  },
+  "Hnefatafl": {
+    "category": {
+      "it": "Giochi Antichi",
+      "en": "Ancient Games"
+    },
+    "tags": {
+      "it": [
+        "Scacchiera",
+        "Scacchi",
+        "Vichinghi",
+        "Storia",
+        "IT",
+        "EN"
+      ],
+      "en": [
+        "Chessboard",
+        "Chess",
+        "Vikings",
+        "History",
+        "IT",
+        "EN"
+      ]
+    }
   }
 }
