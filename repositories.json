@@ -5,12 +5,27 @@
       "url": "https://tagtthespellcaster.github.io/Abacus",
       "description": "Che cos'è e come funziona un abaco, la prima macchina da calcolo della storia. Storia, tutorial, spiegazioni, esercizi e utilizzo libero.",
       "repository": "https://github.com/TagtTheSpellcaster/Abacus",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Didattica",
+      "category_it": "Didattica",
+      "category_en": "Educational",
+      "tags": [
+        "Matematica",
+        "Storia",
+        "Calcoli",
+        "IT"
+      ],
+      "tags_it": [
+        "Matematica",
+        "Storia",
+        "Calcoli",
+        "IT"
+      ],
+      "tags_en": [
+        "Mathematics",
+        "History",
+        "Calculus",
+        "IT"
+      ]
     },
     {
       "name": "Accordatore-Vocale-Accessibile",
@@ -41,12 +56,27 @@
       "url": "https://tagtthespellcaster.github.io/Aether-Poly",
       "description": "Conquista l'Impero del Vapore con questo gioco da tavolo ispirato a Monopoly... in salsa steampunk!",
       "repository": "https://github.com/TagtTheSpellcaster/Aether-Poly",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Machinarium",
+      "category_it": "Machinarium",
+      "category_en": "Machinarium",
+      "tags": [
+        "Strategia",
+        "Monopoli",
+        "Giochi di percorso",
+        "IT"
+      ],
+      "tags_it": [
+        "Strategia",
+        "Monopoli",
+        "Giochi di percorso",
+        "IT"
+      ],
+      "tags_en": [
+        "Strategy",
+        "Monopoly",
+        "Path Games",
+        "IT"
+      ]
     },
     {
       "name": "Apparatus-Tricolumnis",
@@ -207,12 +237,27 @@
       "url": "https://tagtthespellcaster.github.io/Biliardo-all-italiana",
       "description": "Un emulatore di biliardo all'italiana con emulazione fisica avanzata e realistica.",
       "repository": "https://github.com/TagtTheSpellcaster/Biliardo-all-italiana",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Giochi da tavolo e di carte",
+      "category_it": "Giochi da tavolo e di carte",
+      "category_en": "Board & Card Games",
+      "tags": [
+        "Birilli",
+        "Palle",
+        "Biliardo",
+        "IT"
+      ],
+      "tags_it": [
+        "Birilli",
+        "Palle",
+        "Biliardo",
+        "IT"
+      ],
+      "tags_en": [
+        "Pins",
+        "Balls",
+        "Billiards",
+        "IT"
+      ]
     },
     {
       "name": "BioMetaCalc",
@@ -550,12 +595,27 @@
       "url": "https://tagtthespellcaster.github.io/DuneMap",
       "description": "Una mappa stellare interattiva dell'Impero di Dune. Contiene oltre 135 sistemi dello Yale Bright Star Catalog (anch'essi raggiungibili).",
       "repository": "https://github.com/TagtTheSpellcaster/DuneMap",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Utility & Strumenti",
+      "category_it": "Utility & Strumenti",
+      "category_en": "Utilities & Tools",
+      "tags": [
+        "Spazio",
+        "Fantascienza",
+        "Viaggi spaziali",
+        "IT"
+      ],
+      "tags_it": [
+        "Spazio",
+        "Fantascienza",
+        "Viaggi spaziali",
+        "IT"
+      ],
+      "tags_en": [
+        "Space",
+        "Science Fiction",
+        "Space Travel",
+        "IT"
+      ]
     },
     {
       "name": "Dust-Racer",
@@ -724,12 +784,27 @@
       "url": "https://tagtthespellcaster.github.io/Gear-Empire",
       "description": "Un gioco strategico su una plancia mondiale, ispirato al celeberrimo Risiko, in salsa steampunk.",
       "repository": "https://github.com/TagtTheSpellcaster/Gear-Empire",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Giochi da tavolo e di carte",
+      "category_it": "Giochi da tavolo e di carte",
+      "category_en": "Board & Card Games",
+      "tags": [
+        "Giochi di guerra",
+        "Strategia",
+        "Turni",
+        "IT"
+      ],
+      "tags_it": [
+        "Giochi di guerra",
+        "Strategia",
+        "Turni",
+        "IT"
+      ],
+      "tags_en": [
+        "War Games",
+        "Strategy",
+        "Turn-Based",
+        "IT"
+      ]
     },
     {
       "name": "Giallo-alla-Tenuta",
@@ -853,6 +928,18 @@
         "Generator",
         "IT"
       ]
+    },
+    {
+      "name": "Hnefatafl",
+      "url": "https://tagtthespellcaster.github.io/Hnefatafl",
+      "description": "L'antico gioco degli \"scacchi vichinghi\". Storia, regole illustrate, strategia, tre set di regole implementate, gioco fra due persone o singolo contro il computer.",
+      "repository": "https://github.com/TagtTheSpellcaster/Hnefatafl",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
     },
     {
       "name": "i-ching",
@@ -1325,12 +1412,27 @@
       "url": "https://tagtthespellcaster.github.io/Officina-della-Fisica",
       "description": "Un museo interattivo della fisica, dalla fisica classica alle scienze di frontiera.",
       "repository": "https://github.com/TagtTheSpellcaster/Officina-della-Fisica",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Didattica",
+      "category_it": "Didattica",
+      "category_en": "Educational",
+      "tags": [
+        "Fisica",
+        "Scuola",
+        "Matematica",
+        "IT"
+      ],
+      "tags_it": [
+        "Fisica",
+        "Scuola",
+        "Matematica",
+        "IT"
+      ],
+      "tags_en": [
+        "Physics",
+        "School",
+        "Mathematics",
+        "IT"
+      ]
     },
     {
       "name": "Officina-Logica",
@@ -1546,12 +1648,30 @@
       "url": "https://tagtthespellcaster.github.io/Solarium",
       "description": "Come si misura il tempo: la meridiana. Introduzione storica, spiegazione del funzionamento, eserciziario e una sotto-app per progettare la tua personale meridiana.",
       "repository": "https://github.com/TagtTheSpellcaster/Solarium",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Didattica",
+      "category_it": "Didattica",
+      "category_en": "Educational",
+      "tags": [
+        "Meridiana",
+        "Sole",
+        "Tempo",
+        "Misurazione",
+        "IT"
+      ],
+      "tags_it": [
+        "Meridiana",
+        "Sole",
+        "Tempo",
+        "Misurazione",
+        "IT"
+      ],
+      "tags_en": [
+        "Sundial",
+        "Sun",
+        "Time",
+        "Measurement",
+        "IT"
+      ]
     },
     {
       "name": "Street-Crosser",
@@ -1810,12 +1930,30 @@
       "url": "https://tagtthespellcaster.github.io/Visualizzatore-sferico-equirettangolare",
       "description": "Un visualizzatore sferico equirettangolare. Zoom, pan, pan automatico, verifica 2:1, possibilità di padding se l'immagine non è 2.1.",
       "repository": "https://github.com/TagtTheSpellcaster/Visualizzatore-sferico-equirettangolare",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Utility & Strumenti",
+      "category_it": "Utility & Strumenti",
+      "category_en": "Utilities & Tools",
+      "tags": [
+        "Visualizzatore",
+        "Grafica",
+        "Equirettangolare",
+        "Sferico",
+        "IT"
+      ],
+      "tags_it": [
+        "Visualizzatore",
+        "Grafica",
+        "Equirettangolare",
+        "Sferico",
+        "IT"
+      ],
+      "tags_en": [
+        "Viewer",
+        "Graphics",
+        "Equirectangular",
+        "Spherical",
+        "IT"
+      ]
     },
     {
       "name": "Wari",
