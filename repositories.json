@@ -934,12 +934,33 @@
       "url": "https://tagtthespellcaster.github.io/Hnefatafl",
       "description": "L'antico gioco degli \"scacchi vichinghi\". Storia, regole illustrate, strategia, tre set di regole implementate, gioco fra due persone o singolo contro il computer.",
       "repository": "https://github.com/TagtTheSpellcaster/Hnefatafl",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Giochi Antichi",
+      "category_it": "Giochi Antichi",
+      "category_en": "Ancient Games",
+      "tags": [
+        "Scacchiera",
+        "Scacchi",
+        "Vichinghi",
+        "Storia",
+        "IT",
+        "EN"
+      ],
+      "tags_it": [
+        "Scacchiera",
+        "Scacchi",
+        "Vichinghi",
+        "Storia",
+        "IT",
+        "EN"
+      ],
+      "tags_en": [
+        "Chessboard",
+        "Chess",
+        "Vikings",
+        "History",
+        "IT",
+        "EN"
+      ]
     },
     {
       "name": "i-ching",
