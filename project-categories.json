@@ -1424,5 +1424,169 @@
         "IT"
       ]
     }
+  },
+  "Abacus": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Matematica",
+        "Storia",
+        "Calcoli",
+        "IT"
+      ],
+      "en": [
+        "Mathematics",
+        "History",
+        "Calculus",
+        "IT"
+      ]
+    }
+  },
+  "Aether-Poly": {
+    "category": {
+      "it": "Machinarium",
+      "en": "Machinarium"
+    },
+    "tags": {
+      "it": [
+        "Strategia",
+        "Monopoli",
+        "Giochi di percorso",
+        "IT"
+      ],
+      "en": [
+        "Strategy",
+        "Monopoly",
+        "Path Games",
+        "IT"
+      ]
+    }
+  },
+  "Biliardo-all-italiana": {
+    "category": {
+      "it": "Giochi da tavolo e di carte",
+      "en": "Board & Card Games"
+    },
+    "tags": {
+      "it": [
+        "Birilli",
+        "Palle",
+        "Biliardo",
+        "IT"
+      ],
+      "en": [
+        "Pins",
+        "Balls",
+        "Billiards",
+        "IT"
+      ]
+    }
+  },
+  "DuneMap": {
+    "category": {
+      "it": "Utility & Strumenti",
+      "en": "Utilities & Tools"
+    },
+    "tags": {
+      "it": [
+        "Spazio",
+        "Fantascienza",
+        "Viaggi spaziali",
+        "IT"
+      ],
+      "en": [
+        "Space",
+        "Science Fiction",
+        "Space Travel",
+        "IT"
+      ]
+    }
+  },
+  "Gear-Empire": {
+    "category": {
+      "it": "Giochi da tavolo e di carte",
+      "en": "Board & Card Games"
+    },
+    "tags": {
+      "it": [
+        "Giochi di guerra",
+        "Strategia",
+        "Turni",
+        "IT"
+      ],
+      "en": [
+        "War Games",
+        "Strategy",
+        "Turn-Based",
+        "IT"
+      ]
+    }
+  },
+  "Officina-della-Fisica": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Fisica",
+        "Scuola",
+        "Matematica",
+        "IT"
+      ],
+      "en": [
+        "Physics",
+        "School",
+        "Mathematics",
+        "IT"
+      ]
+    }
+  },
+  "Solarium": {
+    "category": {
+      "it": "Didattica",
+      "en": "Educational"
+    },
+    "tags": {
+      "it": [
+        "Meridiana",
+        "Sole",
+        "Tempo",
+        "Misurazione",
+        "IT"
+      ],
+      "en": [
+        "Sundial",
+        "Sun",
+        "Time",
+        "Measurement",
+        "IT"
+      ]
+    }
+  },
+  "Visualizzatore-sferico-equirettangolare": {
+    "category": {
+      "it": "Utility & Strumenti",
+      "en": "Utilities & Tools"
+    },
+    "tags": {
+      "it": [
+        "Visualizzatore",
+        "Grafica",
+        "Equirettangolare",
+        "Sferico",
+        "IT"
+      ],
+      "en": [
+        "Viewer",
+        "Graphics",
+        "Equirectangular",
+        "Spherical",
+        "IT"
+      ]
+    }
   }
 }

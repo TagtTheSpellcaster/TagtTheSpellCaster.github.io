@@ -209,5 +209,45 @@
     "en": {
       "description": "A simulator of the first punch cards, which were used to program Jacquard loom patterns. Includes historical background, tutorials, exercises, and free access."
     }
+  },
+  "Abacus": {
+    "en": {
+      "description": "What is an abacus—the first calculating machine in history—and how does it work? History, tutorials, explanations, exercises, and free access."
+    }
+  },
+  "Aether-Poly": {
+    "en": {
+      "description": "Conquer the Steam Empire with this board game inspired by Monopoly... with a steampunk twist!"
+    }
+  },
+  "Biliardo-all-italiana": {
+    "en": {
+      "description": "An Italian-style billiards emulator with advanced and realistic physics simulation."
+    }
+  },
+  "DuneMap": {
+    "en": {
+      "description": "An interactive star map of the Dune Empire. It contains over 135 systems from the Yale Bright Star Catalog (all of which are accessible)."
+    }
+  },
+  "Gear-Empire": {
+    "en": {
+      "description": "A strategy game set on a world map, inspired by the famous Risiko, with a steampunk twist."
+    }
+  },
+  "Officina-della-Fisica": {
+    "en": {
+      "description": "An interactive physics museum, covering everything from classical physics to cutting-edge science."
+    }
+  },
+  "Solarium": {
+    "en": {
+      "description": "How Time Is Measured: The Sundial. A historical introduction, an explanation of how it works, a workbook, and a sub-app to design your own sundial."
+    }
+  },
+  "Visualizzatore-sferico-equirettangolare": {
+    "en": {
+      "description": "An equirectangular spherical viewer. Zoom, pan, auto-pan, 2:1 verification, and the option to pad the image if it is not in the 2:1 aspect ratio."
+    }
   }
 }
