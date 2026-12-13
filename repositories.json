@@ -672,6 +672,18 @@
       ]
     },
     {
+      "name": "Favicon-App-Icon-Builder",
+      "url": "https://tagtthespellcaster.github.io/Favicon-App-Icon-Builder",
+      "description": "Un generatore di icone e favicon per WPA",
+      "repository": "https://github.com/TagtTheSpellcaster/Favicon-App-Icon-Builder",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "font-inspector",
       "url": "https://tagtthespellcaster.github.io/font-inspector",
       "description": "An easy font inspector and glyph analyzer",
@@ -982,6 +994,18 @@
         "Tradizione",
         "IT"
       ],
+      "tags_en": []
+    },
+    {
+      "name": "Ludus-Latrunculorum",
+      "url": "https://tagtthespellcaster.github.io/Ludus-Latrunculorum",
+      "description": "Gioco da scacchiera dell'antica Roma, fra i possibili antenati dei giochi in stile Hnefatafl. Con storia, regole illustrate, strategia.",
+      "repository": "https://github.com/TagtTheSpellcaster/Ludus-Latrunculorum",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
       "tags_en": []
     },
     {
@@ -1945,6 +1969,18 @@
         "Retrogaming",
         "EN"
       ]
+    },
+    {
+      "name": "Vexilla",
+      "url": "https://tagtthespellcaster.github.io/Vexilla",
+      "description": "Un wargame con mappa esagonale per eserciti antichi/fantasy, con 17 ricostruzioni di battaglie storiche (comprensive di contesto storico e spiegazione dello svolgimento) e una selezione di eserciti storici e fantasy.",
+      "repository": "https://github.com/TagtTheSpellcaster/Vexilla",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
     },
     {
       "name": "Visualizzatore-sferico-equirettangolare",
