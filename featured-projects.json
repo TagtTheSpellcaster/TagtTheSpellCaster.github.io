@@ -14,6 +14,21 @@
       "name": "DuneMap",
       "screenshot": "screenshots/dunemap.webp",
       "alt": "Schermata della mappa stellare interattiva dell'universo di Dune"
+    },
+    {
+      "name": "GrainLayer",
+      "screenshot": "screenshots/grainlayer.webp",
+      "alt": "Schermata di GrainLayer, strumento per applicare un livello di grana alle immagini"
+    },
+    {
+      "name": "StrumPad",
+      "screenshot": "screenshots/strumpad.webp",
+      "alt": "Schermata di StrumPad, macchina di accordi e sintetizzatore analogico per esplorare le progressioni armoniche"
+    },
+    {
+      "name": "Giallo-alla-Tenuta",
+      "screenshot": "screenshots/giallo-alla-tenuta.webp",
+      "alt": "Schermata di Giallo alla Tenuta, gioco investigativo per un giocatore contro il computer"
     }
   ]
 }
