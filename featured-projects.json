@@ -1,0 +1,19 @@
+{
+  "projects": [
+    {
+      "name": "Tutlayin",
+      "screenshot": "screenshots/tutlayin.webp",
+      "alt": "Schermata di Tutlayin, generatore parametrico di lingue artificiali"
+    },
+    {
+      "name": "Calcolatorium",
+      "screenshot": "screenshots/calcolatorium.webp",
+      "alt": "Schermata del Museo interattivo del calcolo"
+    },
+    {
+      "name": "DuneMap",
+      "screenshot": "screenshots/dunemap.webp",
+      "alt": "Schermata della mappa stellare interattiva dell'universo di Dune"
+    }
+  ]
+}
