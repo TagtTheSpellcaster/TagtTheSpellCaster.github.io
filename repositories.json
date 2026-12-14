@@ -513,6 +513,18 @@
       "tags_en": []
     },
     {
+      "name": "Convertitore-RGB-CMYK",
+      "url": "https://tagtthespellcaster.github.io/Convertitore-RGB-CMYK",
+      "description": "Una semplicissima utility che converte un valore RGB in CMYK.",
+      "repository": "https://github.com/TagtTheSpellcaster/Convertitore-RGB-CMYK",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Dadi-Vocali-Accessibili",
       "url": "https://tagtthespellcaster.github.io/Dadi-Vocali-Accessibili",
       "description": "Una piccola app per lanciare i dadi. Risponde ai comandi vocali e restituisce i risultati con una sintesi vocale. NON funziona sotto Windows. Testata in Android e iPhone.",
