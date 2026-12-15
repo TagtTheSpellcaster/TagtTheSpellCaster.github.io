@@ -1595,6 +1595,18 @@
       ]
     },
     {
+      "name": "Pounce",
+      "url": "https://tagtthespellcaster.github.io/Pounce",
+      "description": "Gioco interattivo per gattini scatenati: 1, 2 o 3 \"prede\" si muovono sullo schermo ed esplodono in una nube luminosa con un suono allegro quando vengono \"catturate\"",
+      "repository": "https://github.com/TagtTheSpellcaster/Pounce",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "scorporo-iva",
       "url": "https://tagtthespellcaster.github.io/scorporo-iva",
       "description": "Calcolatrice per lo scorporo dell'IVA.",
