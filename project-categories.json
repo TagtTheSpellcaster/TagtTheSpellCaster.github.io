@@ -1,20 +1,20 @@
 {
   "Arcana-Narrativa": {
     "category": {
-      "it": "RPG & Game Master",
-      "en": "RPG & Game Master"
+      "it": "Creatività & Linguaggi",
+      "en": "Creativity & Languages"
     },
     "tags": {
       "it": [
         "Ispirazione",
         "Narrazione",
-        "Carte",
+        "Strumenti di scrittura",
         "IT"
       ],
       "en": [
         "Inspiration",
         "Narrative",
-        "Cards",
+        "Writing Tools",
         "IT"
       ]
     }
@@ -1610,6 +1610,130 @@
         "History",
         "IT",
         "EN"
+      ]
+    }
+  },
+  "Anteprima-Tipografica-Contrasto-Colori": {
+    "category": {
+      "it": "Utility & Strumenti",
+      "en": "Utilities & Tools"
+    },
+    "tags": {
+      "it": [
+        "Grafica",
+        "Tipografia",
+        "Web",
+        "IT"
+      ],
+      "en": [
+        "Graphic Design",
+        "Typography",
+        "Web",
+        "IT"
+      ]
+    }
+  },
+  "Convertitore-RGB-CMYK": {
+    "category": {
+      "it": "Utility & Strumenti",
+      "en": "Utilities & Tools"
+    },
+    "tags": {
+      "it": [
+        "Grafica",
+        "Colori",
+        "Tipografia",
+        "IT"
+      ],
+      "en": [
+        "Graphic Design",
+        "Colors",
+        "Typography",
+        "IT"
+      ]
+    }
+  },
+  "Favicon-App-Icon-Builder": {
+    "category": {
+      "it": "Utility & Strumenti",
+      "en": "Utilities & Tools"
+    },
+    "tags": {
+      "it": [
+        "Grafica",
+        "Programmazione",
+        "Web",
+        "IT"
+      ],
+      "en": [
+        "Graphics",
+        "Programming",
+        "Web",
+        "IT"
+      ]
+    }
+  },
+  "Ludus-Latrunculorum": {
+    "category": {
+      "it": "Giochi Antichi",
+      "en": "Ancient Games"
+    },
+    "tags": {
+      "it": [
+        "Strategia",
+        "Roma",
+        "Antichità",
+        "IT",
+        "EN"
+      ],
+      "en": [
+        "Strategy",
+        "Rome",
+        "Antiquity",
+        "IT",
+        "EN"
+      ]
+    }
+  },
+  "Pounce": {
+    "category": {
+      "it": "Giochi Arcade",
+      "en": "Arcade Games"
+    },
+    "tags": {
+      "it": [
+        "Gatti",
+        "Interattività",
+        "Caccia",
+        "Sfogo",
+        "IT"
+      ],
+      "en": [
+        "Cats",
+        "Interactivity",
+        "Hunting",
+        "Stress Relief",
+        "IT"
+      ]
+    }
+  },
+  "Vexilla": {
+    "category": {
+      "it": "Giochi da tavolo e di carte",
+      "en": "Board & Card Games"
+    },
+    "tags": {
+      "it": [
+        "Strategia",
+        "Wargame",
+        "Mappa esagonale",
+        "IT"
+      ],
+      "en": [
+        "Strategy",
+        "Wargame",
+        "Hex Map",
+        "IT"
       ]
     }
   }

@@ -104,7 +104,7 @@
   },
   "Arcana-Narrativa": {
     "en": {
-      "description": "When you need a moment of inspiration, pull out the cards."
+      "description": "A tool designed for writers: organize and manage your texts into scenes by drawing on the narrative arcs of the Hero's Journey or Propp's Functions."
     }
   },
   "Automaton-Analyticum": {
@@ -253,6 +253,36 @@
   "Hnefatafl": {
     "en": {
       "description": "The ancient game of “Viking Chess.” History, illustrated rules, strategy, three sets of implemented rules, and gameplay for two players or a single player against the computer."
+    }
+  },
+  "Anteprima-Tipografica-Contrasto-Colori": {
+    "en": {
+      "description": "A small utility for evaluating color contrasts (RGB and Hex) and some fonts, to determine the best combination for a word processing app."
+    }
+  },
+  "Convertitore-RGB-CMYK": {
+    "en": {
+      "description": "A very simple utility that converts an RGB value to CMYK."
+    }
+  },
+  "Favicon-App-Icon-Builder": {
+    "en": {
+      "description": "An icon and favicon generator for WPA"
+    }
+  },
+  "Ludus-Latrunculorum": {
+    "en": {
+      "description": "A board game from ancient Rome, considered one of the possible precursors to Hnefatafl-style games. Includes history, illustrated rules, and strategy."
+    }
+  },
+  "Pounce": {
+    "en": {
+      "description": "Interactive game for energetic kittens: 1, 2, or 3 “prey” move across the screen and explode into a glowing cloud with a cheerful sound when they are “caught”"
+    }
+  },
+  "Vexilla": {
+    "en": {
+      "description": "A wargame with a hexagonal map for ancient and fantasy armies, featuring 17 reenactments of historical battles (complete with historical context and explanations of how the battles unfolded) and a selection of historical and fantasy armies."
     }
   }
 }
