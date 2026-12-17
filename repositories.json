@@ -79,6 +79,18 @@
       ]
     },
     {
+      "name": "Anteprima-Tipografica-Contrasto-Colori",
+      "url": "https://tagtthespellcaster.github.io/Anteprima-Tipografica-Contrasto-Colori",
+      "description": "Una piccola utility per valutare i contrasti colore (RGB e Hex) e alcuni font, per capire qual è la combinazione migliore per un'app di videoscrittura.",
+      "repository": "https://github.com/TagtTheSpellcaster/Anteprima-Tipografica-Contrasto-Colori",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Apparatus-Tricolumnis",
       "url": "https://tagtthespellcaster.github.io/Apparatus-Tricolumnis",
       "description": "La classica Torre di Hanoi, in salsa steampunk",
@@ -108,7 +120,7 @@
     {
       "name": "Arcana-Narrativa",
       "url": "https://tagtthespellcaster.github.io/Arcana-Narrativa",
-      "description": "Quando hai bisogno di un momento di ispirazione, tira fuori le carte.",
+      "description": "Strumento pensato per scrittori: organizza e gestisci i testi in scene sfruttando i percorsi narrativi del Viaggio dell'Eroe o delle Funzioni di Propp.",
       "repository": "https://github.com/TagtTheSpellcaster/Arcana-Narrativa",
       "category": "RPG & Game Master",
       "category_it": "RPG & Game Master",
