@@ -83,12 +83,27 @@
       "url": "https://tagtthespellcaster.github.io/Anteprima-Tipografica-Contrasto-Colori",
       "description": "Una piccola utility per valutare i contrasti colore (RGB e Hex) e alcuni font, per capire qual è la combinazione migliore per un'app di videoscrittura.",
       "repository": "https://github.com/TagtTheSpellcaster/Anteprima-Tipografica-Contrasto-Colori",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Utility & Strumenti",
+      "category_it": "Utility & Strumenti",
+      "category_en": "Utilities & Tools",
+      "tags": [
+        "Grafica",
+        "Tipografia",
+        "Web",
+        "IT"
+      ],
+      "tags_it": [
+        "Grafica",
+        "Tipografia",
+        "Web",
+        "IT"
+      ],
+      "tags_en": [
+        "Graphic Design",
+        "Typography",
+        "Web",
+        "IT"
+      ]
     },
     {
       "name": "Apparatus-Tricolumnis",
@@ -122,25 +137,25 @@
       "url": "https://tagtthespellcaster.github.io/Arcana-Narrativa",
       "description": "Strumento pensato per scrittori: organizza e gestisci i testi in scene sfruttando i percorsi narrativi del Viaggio dell'Eroe o delle Funzioni di Propp.",
       "repository": "https://github.com/TagtTheSpellcaster/Arcana-Narrativa",
-      "category": "RPG & Game Master",
-      "category_it": "RPG & Game Master",
-      "category_en": "RPG & Game Master",
+      "category": "Creatività & Linguaggi",
+      "category_it": "Creatività & Linguaggi",
+      "category_en": "Creativity & Languages",
       "tags": [
         "Ispirazione",
         "Narrazione",
-        "Carte",
+        "Strumenti di scrittura",
         "IT"
       ],
       "tags_it": [
         "Ispirazione",
         "Narrazione",
-        "Carte",
+        "Strumenti di scrittura",
         "IT"
       ],
       "tags_en": [
         "Inspiration",
         "Narrative",
-        "Cards",
+        "Writing Tools",
         "IT"
       ]
     },
@@ -529,12 +544,27 @@
       "url": "https://tagtthespellcaster.github.io/Convertitore-RGB-CMYK",
       "description": "Una semplicissima utility che converte un valore RGB in CMYK.",
       "repository": "https://github.com/TagtTheSpellcaster/Convertitore-RGB-CMYK",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Utility & Strumenti",
+      "category_it": "Utility & Strumenti",
+      "category_en": "Utilities & Tools",
+      "tags": [
+        "Grafica",
+        "Colori",
+        "Tipografia",
+        "IT"
+      ],
+      "tags_it": [
+        "Grafica",
+        "Colori",
+        "Tipografia",
+        "IT"
+      ],
+      "tags_en": [
+        "Graphic Design",
+        "Colors",
+        "Typography",
+        "IT"
+      ]
     },
     {
       "name": "Dadi-Vocali-Accessibili",
@@ -700,12 +730,27 @@
       "url": "https://tagtthespellcaster.github.io/Favicon-App-Icon-Builder",
       "description": "Un generatore di icone e favicon per WPA",
       "repository": "https://github.com/TagtTheSpellcaster/Favicon-App-Icon-Builder",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Utility & Strumenti",
+      "category_it": "Utility & Strumenti",
+      "category_en": "Utilities & Tools",
+      "tags": [
+        "Grafica",
+        "Programmazione",
+        "Web",
+        "IT"
+      ],
+      "tags_it": [
+        "Grafica",
+        "Programmazione",
+        "Web",
+        "IT"
+      ],
+      "tags_en": [
+        "Graphics",
+        "Programming",
+        "Web",
+        "IT"
+      ]
     },
     {
       "name": "font-inspector",
@@ -1025,12 +1070,30 @@
       "url": "https://tagtthespellcaster.github.io/Ludus-Latrunculorum",
       "description": "Gioco da scacchiera dell'antica Roma, fra i possibili antenati dei giochi in stile Hnefatafl. Con storia, regole illustrate, strategia.",
       "repository": "https://github.com/TagtTheSpellcaster/Ludus-Latrunculorum",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Giochi Antichi",
+      "category_it": "Giochi Antichi",
+      "category_en": "Ancient Games",
+      "tags": [
+        "Strategia",
+        "Roma",
+        "Antichità",
+        "IT",
+        "EN"
+      ],
+      "tags_it": [
+        "Strategia",
+        "Roma",
+        "Antichità",
+        "IT",
+        "EN"
+      ],
+      "tags_en": [
+        "Strategy",
+        "Rome",
+        "Antiquity",
+        "IT",
+        "EN"
+      ]
     },
     {
       "name": "Ludus-Vitae",
@@ -1611,12 +1674,30 @@
       "url": "https://tagtthespellcaster.github.io/Pounce",
       "description": "Gioco interattivo per gattini scatenati: 1, 2 o 3 \"prede\" si muovono sullo schermo ed esplodono in una nube luminosa con un suono allegro quando vengono \"catturate\"",
       "repository": "https://github.com/TagtTheSpellcaster/Pounce",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Giochi Arcade",
+      "category_it": "Giochi Arcade",
+      "category_en": "Arcade Games",
+      "tags": [
+        "Gatti",
+        "Interattività",
+        "Caccia",
+        "Sfogo",
+        "IT"
+      ],
+      "tags_it": [
+        "Gatti",
+        "Interattività",
+        "Caccia",
+        "Sfogo",
+        "IT"
+      ],
+      "tags_en": [
+        "Cats",
+        "Interactivity",
+        "Hunting",
+        "Stress Relief",
+        "IT"
+      ]
     },
     {
       "name": "scorporo-iva",
@@ -2011,12 +2092,27 @@
       "url": "https://tagtthespellcaster.github.io/Vexilla",
       "description": "Un wargame con mappa esagonale per eserciti antichi/fantasy, con 17 ricostruzioni di battaglie storiche (comprensive di contesto storico e spiegazione dello svolgimento) e una selezione di eserciti storici e fantasy.",
       "repository": "https://github.com/TagtTheSpellcaster/Vexilla",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Giochi da tavolo e di carte",
+      "category_it": "Giochi da tavolo e di carte",
+      "category_en": "Board & Card Games",
+      "tags": [
+        "Strategia",
+        "Wargame",
+        "Mappa esagonale",
+        "IT"
+      ],
+      "tags_it": [
+        "Strategia",
+        "Wargame",
+        "Mappa esagonale",
+        "IT"
+      ],
+      "tags_en": [
+        "Strategy",
+        "Wargame",
+        "Hex Map",
+        "IT"
+      ]
     },
     {
       "name": "Visualizzatore-sferico-equirettangolare",
