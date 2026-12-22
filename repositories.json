@@ -1594,6 +1594,18 @@
       ]
     },
     {
+      "name": "Organum-Modulare",
+      "url": "https://tagtthespellcaster.github.io/Organum-Modulare",
+      "description": "A pico subtractive modular synth.",
+      "repository": "https://github.com/TagtTheSpellcaster/Organum-Modulare",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Organum-Vaporarium",
       "url": "https://tagtthespellcaster.github.io/Organum-Vaporarium",
       "description": "Riuscirai a ricordare la sequenza di suoni, colori e lunghezza delle canne? Quanto sarà lunga la sequenza che ricordi?",
@@ -1619,28 +1631,6 @@
         "Games",
         "IT"
       ]
-    },
-    {
-      "name": "PicoMoog",
-      "url": "https://tagtthespellcaster.github.io/PicoMoog",
-      "description": "A pico moog emulator. Very pico.",
-      "repository": "https://github.com/TagtTheSpellcaster/PicoMoog",
-      "category": "Musica & Audio",
-      "category_it": "Musica & Audio",
-      "category_en": "Music & Audio",
-      "tags": [
-        "Sintetizzatore",
-        "Moog",
-        "Web Audio",
-        "EN"
-      ],
-      "tags_it": [
-        "Sintetizzatore",
-        "Moog",
-        "Web Audio",
-        "EN"
-      ],
-      "tags_en": []
     },
     {
       "name": "Pole-Racer",
