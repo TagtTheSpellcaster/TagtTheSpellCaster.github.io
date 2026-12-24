@@ -1625,12 +1625,30 @@
       "url": "https://tagtthespellcaster.github.io/Oscillatorium",
       "description": "A pico subtractive modular synth.",
       "repository": "https://github.com/TagtTheSpellcaster/Oscillatorium",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Musica & Audio",
+      "category_it": "Musica & Audio",
+      "category_en": "Music & Audio",
+      "tags": [
+        "Synth",
+        "Musica",
+        "Tastiera",
+        "Modulare",
+        "EN"
+      ],
+      "tags_it": [
+        "Synth",
+        "Musica",
+        "Tastiera",
+        "Modulare",
+        "EN"
+      ],
+      "tags_en": [
+        "Synth",
+        "Music",
+        "Keyboard",
+        "Modular",
+        "EN"
+      ]
     },
     {
       "name": "Pole-Racer",
