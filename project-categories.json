@@ -1736,5 +1736,27 @@
         "IT"
       ]
     }
+  },
+  "Oscillatorium": {
+    "category": {
+      "it": "Musica & Audio",
+      "en": "Music & Audio"
+    },
+    "tags": {
+      "it": [
+        "Synth",
+        "Musica",
+        "Tastiera",
+        "Modulare",
+        "EN"
+      ],
+      "en": [
+        "Synth",
+        "Music",
+        "Keyboard",
+        "Modular",
+        "EN"
+      ]
+    }
   }
 }

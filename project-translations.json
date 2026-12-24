@@ -284,5 +284,13 @@
     "en": {
       "description": "A wargame with a hexagonal map for ancient and fantasy armies, featuring 17 reenactments of historical battles (complete with historical context and explanations of how the battles unfolded) and a selection of historical and fantasy armies."
     }
+  },
+  "Oscillatorium": {
+    "it": {
+      "description": "Un sintetizzatore modulare sottrattivo (non proprio) pico."
+    },
+    "en": {
+      "description": "A (not so) pico subtractive modular synth."
+    }
   }
 }
