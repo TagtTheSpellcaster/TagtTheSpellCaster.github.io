@@ -292,5 +292,10 @@
     "en": {
       "description": "A (not so) pico subtractive modular synth."
     }
+  },
+  "Tombola": {
+    "en": {
+      "description": "Number drawing and ticket printing. A bit steampunk, just the way I like it, plus the Neapolitan Smorfia (and its translations)."
+    }
   }
 }

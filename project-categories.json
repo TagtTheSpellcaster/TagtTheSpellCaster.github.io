@@ -1758,5 +1758,31 @@
         "EN"
       ]
     }
+  },
+  "Tombola": {
+    "category": {
+      "it": "Giochi da tavolo e di carte",
+      "en": "Board & Card Games"
+    },
+    "tags": {
+      "it": [
+        "Fortuna",
+        "Smorfia",
+        "Cartelle",
+        "Azzardo",
+        "Famiglia",
+        "Natale",
+        "IT"
+      ],
+      "en": [
+        "Luck",
+        "Smorfia",
+        "Lottery Tickets",
+        "Gambling",
+        "Family",
+        "Christmas",
+        "IT"
+      ]
+    }
   }
 }
