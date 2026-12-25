@@ -2015,6 +2015,18 @@
       ]
     },
     {
+      "name": "Tombola",
+      "url": "https://tagtthespellcaster.github.io/Tombola",
+      "description": "Estrazione dei numeri e stampa delle cartelle. Un po' steampunk come piace a me, con in più la Smorfia napoletana (e relative traduzioni).",
+      "repository": "https://github.com/TagtTheSpellcaster/Tombola",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Tutlayin",
       "url": "https://tagtthespellcaster.github.io/Tutlayin",
       "description": "A simple yet useful parametric ConLang (Constructed Language) generator",
