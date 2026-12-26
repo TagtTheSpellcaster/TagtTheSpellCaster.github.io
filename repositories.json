@@ -1540,6 +1540,18 @@
       ]
     },
     {
+      "name": "Officina-dei-nomi",
+      "url": "https://tagtthespellcaster.github.io/Officina-dei-nomi",
+      "description": "Piccola utility per creare al volo nomi autentici o verosimili. Utile per scrittori di vari generi narrativi. Contiene una sezione per nomi fantasy e di fantascienza.",
+      "repository": "https://github.com/TagtTheSpellcaster/Officina-dei-nomi",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Officina-della-Fisica",
       "url": "https://tagtthespellcaster.github.io/Officina-della-Fisica",
       "description": "Un museo interattivo della fisica, dalla fisica classica alle scienze di frontiera.",
