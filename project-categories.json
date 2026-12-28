@@ -1784,5 +1784,25 @@
         "IT"
       ]
     }
+  },
+  "Officina-dei-nomi": {
+    "category": {
+      "it": "Creatività & Linguaggi",
+      "en": "Creativity & Languages"
+    },
+    "tags": {
+      "it": [
+        "Nomi",
+        "Personaggi",
+        "Luoghi",
+        "IT"
+      ],
+      "en": [
+        "Names",
+        "Characters",
+        "Places",
+        "IT"
+      ]
+    }
   }
 }

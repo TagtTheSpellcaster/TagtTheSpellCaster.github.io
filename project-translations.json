@@ -297,5 +297,10 @@
     "en": {
       "description": "Number drawing and ticket printing. A bit steampunk, just the way I like it, plus the Neapolitan Smorfia (and its translations)."
     }
+  },
+  "Officina-dei-nomi": {
+    "en": {
+      "description": "A small utility for quickly generating authentic or believable names and characters for stories. Useful for writers of various narrative genres. It includes a section for fantasy and science fiction names."
+    }
   }
 }
