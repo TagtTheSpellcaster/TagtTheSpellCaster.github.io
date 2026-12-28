@@ -1544,12 +1544,27 @@
       "url": "https://tagtthespellcaster.github.io/Officina-dei-nomi",
       "description": "Piccola utility per creare al volo nomi autentici o verosimili e personaggi per racconti. Utile per scrittori di vari generi narrativi. Contiene una sezione per nomi fantasy e di fantascienza.",
       "repository": "https://github.com/TagtTheSpellcaster/Officina-dei-nomi",
-      "category": "Altri progetti",
-      "category_it": "Altri progetti",
-      "category_en": "Other Projects",
-      "tags": [],
-      "tags_it": [],
-      "tags_en": []
+      "category": "Creatività & Linguaggi",
+      "category_it": "Creatività & Linguaggi",
+      "category_en": "Creativity & Languages",
+      "tags": [
+        "Nomi",
+        "Personaggi",
+        "Luoghi",
+        "IT"
+      ],
+      "tags_it": [
+        "Nomi",
+        "Personaggi",
+        "Luoghi",
+        "IT"
+      ],
+      "tags_en": [
+        "Names",
+        "Characters",
+        "Places",
+        "IT"
+      ]
     },
     {
       "name": "Officina-della-Fisica",
