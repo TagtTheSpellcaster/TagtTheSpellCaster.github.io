@@ -2053,7 +2053,7 @@
     {
       "name": "Tutlayin",
       "url": "https://tagtthespellcaster.github.io/Tutlayin",
-      "description": "A simple yet useful parametric ConLang (Constructed Language) generator",
+      "description": "Constructed language (conlang) generator for fantasy and science fiction: sound changes, lexicon, grammar, writing systems and sample sentences. Runs in the browser, no dependencies.",
       "repository": "https://github.com/TagtTheSpellcaster/Tutlayin",
       "category": "Creatività & Linguaggi",
       "category_it": "Creatività & Linguaggi",
