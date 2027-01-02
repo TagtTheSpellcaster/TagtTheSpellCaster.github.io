@@ -2027,6 +2027,18 @@
       ]
     },
     {
+      "name": "theatrum-orbis",
+      "url": "https://tagtthespellcaster.github.io/theatrum-orbis",
+      "description": "Un generatore di mappe procedurale, ideato per scrittori che hanno bisogno di creare la mappa di un mondo per le loro storie.",
+      "repository": "https://github.com/TagtTheSpellcaster/theatrum-orbis",
+      "category": "Altri progetti",
+      "category_it": "Altri progetti",
+      "category_en": "Other Projects",
+      "tags": [],
+      "tags_it": [],
+      "tags_en": []
+    },
+    {
       "name": "Tombola",
       "url": "https://tagtthespellcaster.github.io/Tombola",
       "description": "Estrazione dei numeri e stampa delle cartelle. Un po' steampunk come piace a me, con in più la Smorfia napoletana (e relative traduzioni).",
